@@ -1,0 +1,43 @@
+/* Write your CSS here */
+* {
+  margin: 0px;
+  box-sizing: border-box;
+}
+.bg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.google {
+  height: 180px;
+  
+  margin-bottom: 25px;
+  
+}
+
+.search-cont {
+  min-width: 100%;
+  border-radius: 18px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  padding: 20px;
+}
+.icon {
+  height: 40px;
+  margin-right: 10px;
+}
+
+input {
+  border: none;
+  outline: none;
+  height: 40px;
+  width: 88%;
+  font-size: 20px;
+  cursor: pointer;
+}
+.bar {
+  display: flex;
+}
+.suggest {
+  margin: 0px;
+}
